@@ -1,8 +1,27 @@
-<h1 align="center">wip</h1>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@sinanin_n" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@sinanin_n" height="30" width="40" /></a>
-<a href="https://fb.com/na nin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="na nin" height="30" width="40" /></a>
-<a href="https://instagram.com/@sinanin_." target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@sinanin_." height="30" width="40" /></a>
-<a href="https://discord.gg/950294189017563177" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="950294189017563177" height="30" width="40" /></a>
-</p>
+<div align="center">
+
+  <img src="./assets/button-computer.gif" alt="Best viewed with a computer" />
+
+  <br />
+
+  <img src="./assets/kiss-me-banner.png" width="520" alt="kiss me!" />
+
+  <br />
+
+  <table align="center">
+    <tr>
+      <td align="center" valign="middle">
+        <img src="./assets/charm-left.gif" width="72" alt="" />
+      </td>
+      <td align="center" valign="middle">
+        <img src="./assets/tamagotchi.png" width="260" alt="Tamagotchi" />
+      </td>
+      <td align="center" valign="middle">
+        <img src="./assets/charm-right.gif" width="72" alt="" />
+      </td>
+    </tr>
+  </table>
+
+  <img src="./assets/rotten-banner.gif" width="320" alt="rotten to the core!" />
+
+</div>
